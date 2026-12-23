@@ -1,39 +1,58 @@
+
 # Linux Server Health Monitoring Toolkit
 
-## Project status
-Beginner learning project. Complete the setup and test the script before describing it as a completed project on your resume.
+## Project Overview
+A beginner Linux system administration project that uses a Bash script to automate basic server health checks and monitor system resource utilization.
 
-## Goal
-Create a Bash script that checks basic Linux system health and prints a simple report:
-- Current date/time
-- Hostname and operating system
-- Disk usage
-- Memory usage
-- Running services/processes (basic process list)
-- A warning if disk usage reaches a chosen threshold
+## Problem
+Manually checking system resources can be time-consuming. Regular monitoring helps identify resource usage issues and provides better visibility into system health.
 
-## Requirements
-- Ubuntu Linux (a virtual machine or WSL Ubuntu on Windows is fine)
-- Terminal
-- Bash
+## Objectives
+- Monitor disk space and memory usage.
+- Display operating system and system uptime information.
+- View running processes.
+- Identify high disk utilization.
+- Automate basic Linux health checks using Bash.
 
-## Files
-- `scripts/server_health.sh` — starter monitoring script
-- `docs/learning-notes.md` — commands and concepts to learn
-- `docs/test-checklist.md` — steps to test the script
+## Technologies Used
+- Ubuntu Linux
+- Bash Shell Scripting
+- Linux Command-Line Tools
+- Windows Subsystem for Linux (WSL)
 
-## Run it
-1. Open Ubuntu Terminal.
-2. Move into this project folder.
-3. Make the script executable:
-   `chmod +x scripts/server_health.sh`
-4. Run it:
-   `./scripts/server_health.sh`
-5. Read each output line and learn what it means.
-6. Test it and record what you observed in the test checklist.
+## Features
+- Displays date and hostname.
+- Reports operating system information.
+- Checks disk usage and available storage.
+- Displays memory utilization.
+- Reports system uptime.
+- Lists running processes.
+- Checks disk usage against an 80% threshold.
+- Performs read-only checks without modifying system settings.
 
-## Resume bullet (use only after completing and testing)
-Created a beginner Bash-based Linux health-check script to display system, memory, disk-usage and process information, with a configurable disk-usage warning.
+## Execution
 
-## Important
-This is a learning project, not a production monitoring solution. It does not automatically repair systems or monitor them continuously.
+Run the script using:
+
+```bash
+bash scripts/server_health.sh
+```
+
+## Testing and Results
+- Successfully executed the script in Ubuntu Linux.
+- Verified disk usage, memory, uptime, and process information.
+- Confirmed the disk threshold check works.
+- Received a successful health-check completion message.
+
+## Learning Outcomes
+- Basic Linux command-line operations.
+- Introduction to Bash scripting.
+- Understanding system resource monitoring.
+- Basic troubleshooting and health-check automation.
+
+## Future Improvements
+- Add CPU utilization monitoring.
+- Generate automated health reports.
+- Introduce configurable alert thresholds.
+
+**Project Type:** Beginner Linux System Administration & Automation
